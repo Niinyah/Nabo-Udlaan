@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Naboudlån",
+    "slug": "naboudlaan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Naboudlån bruger din placering til at vise ting i nærheden og placere dine egne ting på kortet.",
+        "NSCameraUsageDescription": "Tag et billede af den ting, du vil låne ud.",
+        "NSPhotoLibraryUsageDescription": "Vælg et billede af den ting, du vil låne ud."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Naboudlån bruger din placering til at vise ting i nærheden."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Vælg et billede af den ting, du vil låne ud.",
+          "cameraPermission": "Tag et billede af den ting, du vil låne ud."
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "scheme": "naboudlaan",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
